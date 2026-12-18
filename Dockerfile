@@ -1,7 +1,7 @@
 # renovate: datasource=github-releases packageName=librenms/librenms versioning=semver
 ARG LIBRENMS_VERSION="Dev"
 ARG ALPINE_VERSION="3.23"
-ARG SYSLOGNG_VERSION="4.10.2-r1"
+ARG SYSLOGNG_VERSION="4.11.0-r1"
 
 FROM crazymax/yasu:latest AS yasu
 FROM crazymax/alpine-s6:${ALPINE_VERSION}-2.2.0.3
